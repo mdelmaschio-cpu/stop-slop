@@ -27,3 +27,26 @@ The 5 scoring dimensions are directness, rhythm, trust, authenticity, and densit
 - One entry per line, prefixed with an ISO date (`YYYY-MM-DD: ...`).
 - Log general stylistic preferences that apply across future sessions, not task-specific details.
 - The skill appends to this file automatically during use; you can also append manually.
+- `feedback.log` is committed to the repo so preferences persist across machines and contributors.
+
+## The 8 Rules
+
+The skill enforces these rules (documented in README.md):
+
+1. **No throat-clearing** — no "I'll now...", "Certainly!", "Great question"
+2. **Active voice** — eliminate passive constructions
+3. **Concrete nouns** — no vague abstractions ("solution", "approach", "framework")
+4. **Specific verbs** — replace "utilize", "leverage", "implement" with direct verbs
+5. **No hedge stacking** — one qualifier per claim; remove redundant hedges
+6. **Cut filler transitions** — "it's worth noting that", "importantly", "at the end of the day"
+7. **No AI tells** — "delve", "nuanced", "comprehensive", "robust", "seamlessly"
+8. **Show, don't disclaim** — never explain that you're being direct; just be direct
+
+## Contributing
+
+Changes to this repository are typically:
+- Editing `SKILL.md` to adjust scoring rubrics, rewrite logic, or add/remove rules
+- Editing `feedback.log` to add permanent stylistic preferences
+- Editing `README.md` to update documentation
+
+No build step. No tests. Use the skill itself to review prose changes before committing.
